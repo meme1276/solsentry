@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SolSentry — Solana pool scout</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header>
+  <h1>🛰️ SolSentry</h1>
+  <p class="sub">Solana new-pool scout &amp; wallet watchdog — every number traced to live CoinGecko data.</p>
+  <div class="controls">
+    <button id="refresh">↻ Run fresh scan</button>
+    <span id="status">Loading…</span>
+  </div>
+</header>
+<main>
+  <section id="summary" class="summary"></section>
+  <h2>Scored pools</h2>
+  <section id="pools"></section>
+  <h2>Wallet watch</h2>
+  <section id="wallets"><p class="muted">Loading wallet watch…</p></section>
+  <h2>How it scores</h2>
+  <section class="explain">
+    <p>Each pool starts at 100 and loses points only for concrete, evidenced reasons:
+    thin reserves, dead volume, live mint/freeze authority (read straight from the
+    Solana mint account), parabolic or dumping price action, and almost no buyers.
+    Scores are SolSentry's own rules — <b>not</b> CoinGecko fields — and are not investment advice.</p>
+    <p id="sources" class="muted"></p>
+  </section>
+</main>
+<footer>Data by CoinGecko API · Solana data via public mainnet RPC · Built for the Long Tail: AI Agents track (Superteam Earn × CoinGecko), Dec 2026.</footer>
+<script src="/app.js"></script>
+</body>
+</html>

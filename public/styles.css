@@ -1,0 +1,18 @@
+body{font-family:system-ui,-apple-system,sans-serif;max-width:960px;margin:0 auto;padding:24px;background:#0f1115;color:#e8eaf0}
+h1{margin:0}.sub{color:#9aa3b2;margin:4px 0 16px}
+.controls{display:flex;gap:12px;align-items:center;margin-bottom:8px}
+button{background:#22c55e;color:#06210f;border:0;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer}
+button:disabled{opacity:.5;cursor:wait}
+#status{color:#9aa3b2}
+.summary{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}
+.pill{background:#171a21;border:1px solid #2a2f3a;border-radius:10px;padding:10px 16px}
+.pill b{font-size:20px;display:block}
+.card{border:1px solid #2a2f3a;border-radius:12px;padding:16px;margin:14px 0;background:#171a21}
+.card.watch{border-left:6px solid #22c55e}.card.caution{border-left:6px solid #eab308}.card.avoid{border-left:6px solid #ef4444}
+.card h3{margin:0 0 4px}.score{float:right;font-size:18px}
+.meta{color:#9aa3b2;font-size:13px}table{border-collapse:collapse;margin:10px 0}
+th,td{padding:4px 16px 4px 0;text-align:left;vertical-align:top}
+th{color:#9aa3b2;font-weight:600}
+.ok{color:#22c55e}.muted{color:#9aa3b2}code{font-size:12px;word-break:break-all}
+footer{color:#9aa3b2;font-size:13px;margin-top:28px;border-top:1px solid #2a2f3a;padding-top:12px}
+ul{margin:6px 0}

@@ -1,0 +1,346 @@
+{
+  "agent": "SolSentry",
+  "rulesVersion": "1.0.0",
+  "dataMode": "keyless-public",
+  "generatedAt": "2026-12-11T09:51:54.885Z",
+  "sol": {
+    "priceUsd": 57.2,
+    "change24hPct": -4.340526800920356
+  },
+  "sources": [
+    "GET /simple/price (api.coingecko.com)",
+    "GET /onchain/networks/solana/new_pools (api.coingecko.com)",
+    "Solana RPC getAccountInfo (public mainnet RPC)",
+    "GET /networks/solana/pools/{address} (api.geckoterminal.com)"
+  ],
+  "errors": [],
+  "summary": {
+    "poolsScanned": 20,
+    "poolsScored": 6,
+    "verdictCounts": {
+      "WATCH": 3,
+      "CAUTION": 3,
+      "AVOID": 0
+    }
+  },
+  "candidates": [
+    {
+      "poolAddress": "EtaBpBWNBFhFGYE96yGuVaCdzMxC49fJn4u5yFxTyYT3",
+      "poolName": "Cyberoo / SOL",
+      "tokenSymbol": "Cyberoo",
+      "tokenMint": "5Xz3DUej8fgtSmDbNungT7QaeLMAGrezWR7MyKNkmoon",
+      "dex": "pumpswap",
+      "poolCreatedAt": "2026-12-11T09:49:50Z",
+      "ageMinutes": 2.1847166666666666,
+      "priceUsd": 0.04338000211156749,
+      "fdvUsd": 37417.73724,
+      "marketCapUsd": null,
+      "reserveUsd": 71942.4466,
+      "volumeUsd24h": 2906.7660578087,
+      "priceChange24hPct": 7.877,
+      "transactions24hBuys": 28,
+      "transactions24hSells": 6,
+      "mintAuthorityRenounced": true,
+      "freezeAuthorityRenounced": true,
+      "gtScore": null,
+      "topHolders": null,
+      "sources": [
+        "GET /simple/price (api.coingecko.com)",
+        "GET /onchain/networks/solana/new_pools (api.coingecko.com)",
+        "Solana RPC getAccountInfo (public mainnet RPC)"
+      ],
+      "detailSource": "GET /networks/solana/pools/{address} (api.geckoterminal.com)",
+      "assessment": {
+        "score": 90,
+        "verdict": "WATCH",
+        "deductions": [
+          {
+            "rule": "volume_modest",
+            "points": -5,
+            "evidence": "h24 volume $2907",
+            "why": "Modest trading activity."
+          },
+          {
+            "rule": "pool_brand_new",
+            "points": -5,
+            "evidence": "created 2 min ago",
+            "why": "Minutes old: no track record at all."
+          }
+        ]
+      }
+    },
+    {
+      "poolAddress": "DfpJz2DyHLij2Ea6ZeuRsK28yuiEL4WD7ptXbamRAqzP",
+      "poolName": "Koji / SOL",
+      "tokenSymbol": "Koji",
+      "tokenMint": "1WBVtXu1tRURKNTdUsgDg1kcjC1AXNpPEgAmdP4VKEz",
+      "dex": "meteora-damm-v2",
+      "poolCreatedAt": "2026-12-11T09:49:46Z",
+      "ageMinutes": 8.664416666666666,
+      "priceUsd": 0.000012028123420353867,
+      "fdvUsd": 11883.89433,
+      "marketCapUsd": null,
+      "reserveUsd": 23256.5692,
+      "volumeUsd24h": 1987.791189668,
+      "priceChange24hPct": 3.64,
+      "transactions24hBuys": 19,
+      "transactions24hSells": 8,
+      "mintAuthorityRenounced": true,
+      "freezeAuthorityRenounced": true,
+      "gtScore": null,
+      "topHolders": null,
+      "sources": [
+        "GET /simple/price (api.coingecko.com)",
+        "GET /onchain/networks/solana/new_pools (api.coingecko.com)",
+        "Solana RPC getAccountInfo (public mainnet RPC)"
+      ],
+      "detailSource": "GET /networks/solana/pools/{address} (api.geckoterminal.com)",
+      "assessment": {
+        "score": 85,
+        "verdict": "WATCH",
+        "deductions": [
+          {
+            "rule": "reserve_modest",
+            "points": -5,
+            "evidence": "reserve $23257",
+            "why": "Modest liquidity for a new pool."
+          },
+          {
+            "rule": "volume_modest",
+            "points": -5,
+            "evidence": "h24 volume $1988",
+            "why": "Modest trading activity."
+          },
+          {
+            "rule": "pool_brand_new",
+            "points": -5,
+            "evidence": "created 9 min ago",
+            "why": "Minutes old: no track record at all."
+          }
+        ]
+      }
+    },
+    {
+      "poolAddress": "6zzKaPBNFJP83unpHyE2CxA3GjiEBiZHF9uZmcdYGsEq",
+      "poolName": "DJUNGEL / Punch",
+      "tokenSymbol": "DJUNGEL",
+      "tokenMint": "AsN42A1ZhB8dsa8PvvSkMayddoNM8474kwPpPuzppump",
+      "dex": "pump-fun",
+      "poolCreatedAt": "2026-12-11T09:49:54Z",
+      "ageMinutes": 8.6907,
+      "priceUsd": 0.000005530951298627984,
+      "fdvUsd": 5877.942478,
+      "marketCapUsd": null,
+      "reserveUsd": 3202.9355,
+      "volumeUsd24h": 1196.0981313475,
+      "priceChange24hPct": 6.243,
+      "transactions24hBuys": 4,
+      "transactions24hSells": 1,
+      "mintAuthorityRenounced": true,
+      "freezeAuthorityRenounced": true,
+      "gtScore": null,
+      "topHolders": null,
+      "sources": [
+        "GET /simple/price (api.coingecko.com)",
+        "GET /onchain/networks/solana/new_pools (api.coingecko.com)",
+        "Solana RPC getAccountInfo (public mainnet RPC)"
+      ],
+      "detailSource": "GET /networks/solana/pools/{address} (api.geckoterminal.com)",
+      "assessment": {
+        "score": 70,
+        "verdict": "CAUTION",
+        "deductions": [
+          {
+            "rule": "reserve_thin",
+            "points": -15,
+            "evidence": "reserve $3203",
+            "why": "Thin liquidity: large trades face heavy slippage."
+          },
+          {
+            "rule": "volume_modest",
+            "points": -5,
+            "evidence": "h24 volume $1196",
+            "why": "Modest trading activity."
+          },
+          {
+            "rule": "pool_brand_new",
+            "points": -5,
+            "evidence": "created 9 min ago",
+            "why": "Minutes old: no track record at all."
+          },
+          {
+            "rule": "few_buys",
+            "points": -5,
+            "evidence": "4 buys in 24h",
+            "why": "Barely any buyers so far."
+          }
+        ]
+      }
+    },
+    {
+      "poolAddress": "C8Z59fmHKDnk3x9wxMyK6KAQqdhBzYP3daiYwWoXsCEk",
+      "poolName": "Koji / SOL",
+      "tokenSymbol": "Koji",
+      "tokenMint": "NCcGFkwTFWw4joCDMuGh7uUjQSkPaQbnAWG7As7pRGB",
+      "dex": "pump-fun",
+      "poolCreatedAt": "2026-12-11T09:49:48Z",
+      "ageMinutes": 8.943666666666667,
+      "priceUsd": 0.0000031012887473671615,
+      "fdvUsd": 3251.268545,
+      "marketCapUsd": null,
+      "reserveUsd": 2269.4885,
+      "volumeUsd24h": 2188.1790662754,
+      "priceChange24hPct": 30.461,
+      "transactions24hBuys": 30,
+      "transactions24hSells": 18,
+      "mintAuthorityRenounced": true,
+      "freezeAuthorityRenounced": true,
+      "gtScore": null,
+      "topHolders": null,
+      "sources": [
+        "GET /simple/price (api.coingecko.com)",
+        "GET /onchain/networks/solana/new_pools (api.coingecko.com)",
+        "Solana RPC getAccountInfo (public mainnet RPC)"
+      ],
+      "detailSource": "GET /networks/solana/pools/{address} (api.geckoterminal.com)",
+      "assessment": {
+        "score": 75,
+        "verdict": "WATCH",
+        "deductions": [
+          {
+            "rule": "reserve_thin",
+            "points": -15,
+            "evidence": "reserve $2269",
+            "why": "Thin liquidity: large trades face heavy slippage."
+          },
+          {
+            "rule": "volume_modest",
+            "points": -5,
+            "evidence": "h24 volume $2188",
+            "why": "Modest trading activity."
+          },
+          {
+            "rule": "pool_brand_new",
+            "points": -5,
+            "evidence": "created 9 min ago",
+            "why": "Minutes old: no track record at all."
+          }
+        ]
+      }
+    },
+    {
+      "poolAddress": "HRxrxnu4dwrZm565txfYD3RBGsw3ZUNvtu156SW4S8Ai",
+      "poolName": "PEPEBACK / SOL",
+      "tokenSymbol": "PEPEBACK",
+      "tokenMint": "FYk72GmC57C8j9q9dmaYhtxGfAMzsUeyXGqoFiSyrdXr",
+      "dex": "orca",
+      "poolCreatedAt": "2026-12-11T09:50:04Z",
+      "ageMinutes": 8.833383333333334,
+      "priceUsd": 0.00005022983858513603,
+      "fdvUsd": 43513.21404,
+      "marketCapUsd": null,
+      "reserveUsd": 1859.32362987259,
+      "volumeUsd24h": 5.6690463666,
+      "priceChange24hPct": 0,
+      "transactions24hBuys": 1,
+      "transactions24hSells": 0,
+      "mintAuthorityRenounced": true,
+      "freezeAuthorityRenounced": true,
+      "gtScore": null,
+      "topHolders": null,
+      "sources": [
+        "GET /simple/price (api.coingecko.com)",
+        "GET /onchain/networks/solana/new_pools (api.coingecko.com)",
+        "Solana RPC getAccountInfo (public mainnet RPC)"
+      ],
+      "detailSource": "GET /networks/solana/pools/{address} (api.geckoterminal.com)",
+      "assessment": {
+        "score": 55,
+        "verdict": "CAUTION",
+        "deductions": [
+          {
+            "rule": "reserve_thin",
+            "points": -15,
+            "evidence": "reserve $1859",
+            "why": "Thin liquidity: large trades face heavy slippage."
+          },
+          {
+            "rule": "volume_dead",
+            "points": -20,
+            "evidence": "h24 volume $6",
+            "why": "Almost no trading in the last 24h."
+          },
+          {
+            "rule": "pool_brand_new",
+            "points": -5,
+            "evidence": "created 9 min ago",
+            "why": "Minutes old: no track record at all."
+          },
+          {
+            "rule": "few_buys",
+            "points": -5,
+            "evidence": "1 buys in 24h",
+            "why": "Barely any buyers so far."
+          }
+        ]
+      }
+    },
+    {
+      "poolAddress": "CM9pxZNdQv1w23AF4XWdjaW3mPKc8odYG6fmdXaNMjXV",
+      "poolName": "LOCS / SOL",
+      "tokenSymbol": "LOCS",
+      "tokenMint": "2aan1fWUQ7tjUjc9iLmnpBgLGNVsGMZmakNKvoy8pump",
+      "dex": "pump-fun",
+      "poolCreatedAt": "2026-12-11T09:49:41Z",
+      "ageMinutes": 9.378316666666667,
+      "priceUsd": 0.0000016936708618681084,
+      "fdvUsd": 4481.734082,
+      "marketCapUsd": null,
+      "reserveUsd": 1775.4311,
+      "volumeUsd24h": 8.6808315897,
+      "priceChange24hPct": 39.53,
+      "transactions24hBuys": 4,
+      "transactions24hSells": 4,
+      "mintAuthorityRenounced": true,
+      "freezeAuthorityRenounced": true,
+      "gtScore": null,
+      "topHolders": null,
+      "sources": [
+        "GET /simple/price (api.coingecko.com)",
+        "GET /onchain/networks/solana/new_pools (api.coingecko.com)",
+        "Solana RPC getAccountInfo (public mainnet RPC)"
+      ],
+      "detailSource": "GET /networks/solana/pools/{address} (api.geckoterminal.com)",
+      "assessment": {
+        "score": 55,
+        "verdict": "CAUTION",
+        "deductions": [
+          {
+            "rule": "reserve_thin",
+            "points": -15,
+            "evidence": "reserve $1775",
+            "why": "Thin liquidity: large trades face heavy slippage."
+          },
+          {
+            "rule": "volume_dead",
+            "points": -20,
+            "evidence": "h24 volume $9",
+            "why": "Almost no trading in the last 24h."
+          },
+          {
+            "rule": "pool_brand_new",
+            "points": -5,
+            "evidence": "created 9 min ago",
+            "why": "Minutes old: no track record at all."
+          },
+          {
+            "rule": "few_buys",
+            "points": -5,
+            "evidence": "4 buys in 24h",
+            "why": "Barely any buyers so far."
+          }
+        ]
+      }
+    }
+  ]
+}

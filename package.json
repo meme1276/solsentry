@@ -1,0 +1,1 @@
+{"description":"SolSentry — a Solana new-pool scout and wallet watchdog agent built on live CoinGecko data.","engines":{"node":">=20"},"license":"MIT","name":"solsentry","scripts":{"scout":"node src/cli.mjs scout","selfcheck":"node test/selfcheck.mjs","start":"node src/server.mjs","watch":"node src/cli.mjs watch"},"type":"module","version":"0.1.0"}
